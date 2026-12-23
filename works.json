@@ -360,18 +360,16 @@
    "order": 106,
    "title": "드리미·보태미·돋움이",
    "cat": "캐릭터·굿즈",
-   "status": "발표 대기",
+   "status": "미선정",
    "period": "2026.12",
    "apps": [
     {
      "short": "신보",
      "name": "신용보증재단중앙회 신규 캐릭터 디자인 공모전",
      "deadline": "2026-12-14",
-     "announce": "2026-12-18",
-     "announceText": "12.18 지남",
-     "result": "발표 대기",
-     "where": "https://www.all-con.co.kr/view/contest/545625",
-     "note": "예정일이 지났는데 아직 발표 없음"
+     "announce": "2026-12-23",
+     "result": "미선정 (12.23 발표)",
+     "where": "https://www.all-con.co.kr/view/contest/545625"
     }
    ]
   },
@@ -379,18 +377,16 @@
    "order": 107,
    "title": "아직 아가에요",
    "cat": "영상",
-   "status": "발표 대기",
+   "status": "미선정",
    "period": "2026.12",
    "apps": [
     {
      "short": "해수부",
      "name": "2026 건전한 낚시문화 콘텐츠 공모전 (영상)",
      "deadline": "2026-12-14",
-     "announce": "2026-12-24",
-     "announceText": "12.23~24경",
-     "result": "발표 대기",
-     "where": "https://www.fipa.or.kr/fipa/bbs/i-326/detail.do?ntt_sn=9445",
-     "note": "수상자만 개별 연락"
+     "announce": "2026-12-23",
+     "result": "미선정 (12.23 발표)",
+     "where": "https://www.fipa.or.kr/fipa/bbs/i-326/detail.do?ntt_sn=9445"
     }
    ]
   },
