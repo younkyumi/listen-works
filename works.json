@@ -1,0 +1,562 @@
+{
+ "updated": "2026-12-23",
+ "works": [
+  {
+   "order": 1,
+   "title": "리슨스튜디오 홈페이지 + 회사소개서",
+   "cat": "프로그램·웹",
+   "status": "공개",
+   "period": "2026.12",
+   "desc": "리슨 패밀리(리슨스튜디오·더리슨·몽상뷰) 소개 사이트와 회사소개서",
+   "img": "https://listenstudio.co.kr/og.jpg",
+   "links": [
+    [
+     "listenstudio.co.kr",
+     "https://listenstudio.co.kr"
+    ]
+   ]
+  },
+  {
+   "order": 2,
+   "title": "배우 홈페이지 younkyumi.com",
+   "cat": "프로그램·웹",
+   "status": "공개",
+   "period": "2026.12",
+   "desc": "배우 윤규미 프로필·사진·영상",
+   "img": "https://younkyumi.com/og.jpg",
+   "links": [
+    [
+     "younkyumi.com",
+     "https://younkyumi.com"
+    ]
+   ]
+  },
+  {
+   "order": 3,
+   "title": "식빵 존 John — 「존의 여행」 주인공",
+   "cat": "캐릭터·굿즈",
+   "status": "제작 중",
+   "period": "2026.11 ~",
+   "desc": "서울 사는 하얀 식빵 한 조각이 작은 도시로 빵 하나 사러 떠나는 점토 캐릭터 시리즈. 1편 대전, 2편 홍천",
+   "links": [
+    [
+     "인스타 baekjohn.trip",
+     "https://www.instagram.com/baekjohn.trip"
+    ]
+   ]
+  },
+  {
+   "order": 4,
+   "title": "〈빵의 도시〉 City of Bread (AI 뮤직비디오)",
+   "cat": "영상",
+   "status": "발표 대기",
+   "period": "2026.11 ~ 12",
+   "desc": "대전을 빵의 도시로 그린 점토 AI 뮤직비디오. 파리 Artefact AI 영화제 공식 상영작",
+   "img": "https://i.ytimg.com/vi/mWY5Uat68Zg/maxresdefault.jpg",
+   "links": [
+    [
+     "유튜브",
+     "https://youtu.be/mWY5Uat68Zg"
+    ],
+    [
+     "파리 Artefact 작품 페이지 (투표)",
+     "https://www.artefact-ai-film-festival.com/gallery/6b108305e5292"
+    ]
+   ],
+   "apps": [
+    {
+     "short": "파리 투표",
+     "name": "Artefact AI Film Festival with mk2 (파리)",
+     "announce": "2027-01-13",
+     "announceText": "~1.13",
+     "result": "공식 상영작 · 대중 투표 중",
+     "note": "대중 투표 마감"
+    },
+    {
+     "short": "Chroma",
+     "name": "Chroma Awards 시즌2 · MV",
+     "deadline": "2027-01-07",
+     "announce": "2027-02-12",
+     "result": "발표 대기"
+    },
+    {
+     "short": "대전",
+     "name": "제2회 대전국제AI영화제 · AI Music Videos",
+     "announce": "2027-02-28",
+     "result": "발표 대기"
+    },
+    {
+     "short": "KCAIF",
+     "name": "KCAIF · AI Music Video",
+     "announce": "2027-04-15",
+     "result": "발표 대기"
+    },
+    {
+     "short": "SIAFF",
+     "name": "서울국제AI영화제 · AI Music Video",
+     "announce": "2027-05-05",
+     "result": "발표 대기"
+    },
+    {
+     "short": "GAIMVA",
+     "name": "GAIMVA · Best Narrative AI Music Video",
+     "announce": "2027-06-30",
+     "result": "발표 대기"
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "title": "웰니스 슬립시티 홍천 — 8개 프로젝트 지도",
+   "cat": "기획안·문서",
+   "status": "제작 중",
+   "period": "2026.12"
+  },
+  {
+   "order": 6,
+   "title": "제1회 홍천 잣 축제 「까잣! 먹잣! 자잣!」 사업신청서",
+   "cat": "기획안·문서",
+   "status": "발표 대기",
+   "period": "2026.12",
+   "apps": [
+    {
+     "short": "농촌창업",
+     "name": "2027 농촌창업 경진대회",
+     "deadline": "2026-12-10",
+     "announce": "2026-12-31",
+     "announceText": "12월 중",
+     "result": "접수 완료 · 예선 결과 대기 (본선 1월, 결선 2월)",
+     "note": "예선 결과"
+    }
+   ]
+  },
+  {
+   "order": 7,
+   "title": "홍천 잣 축제 공식 포스터",
+   "cat": "포스터·이미지",
+   "status": "제출 완료",
+   "period": "2026.12"
+  },
+  {
+   "order": 8,
+   "title": "홍천 잣 축제 굿즈·조형물 시안",
+   "cat": "캐릭터·굿즈",
+   "status": "제작 중",
+   "period": "2026.12"
+  },
+  {
+   "order": 9,
+   "title": "「존의 여행」 홍천 편 — 잣토리 MV 「까잣! 먹잣! 자잣!」",
+   "cat": "영상",
+   "status": "공개",
+   "period": "2026.12",
+   "desc": "식빵 존이 잣의 요정 잣토리를 만나는 홍천 홍보 점토 애니 MV (3분 14초)",
+   "img": "https://i.ytimg.com/vi/A8rRdD0PODk/maxresdefault.jpg",
+   "links": [
+    [
+     "유튜브",
+     "https://youtu.be/A8rRdD0PODk"
+    ]
+   ]
+  },
+  {
+   "order": 10,
+   "title": "어린이극 「존과 잣토리」",
+   "cat": "기획안·문서",
+   "status": "제작 중",
+   "period": "2026.12"
+  },
+  {
+   "order": 11,
+   "title": "㈜더리슨 회사소개서",
+   "cat": "기획안·문서",
+   "status": "제작 중",
+   "period": "2026.12"
+  },
+  {
+   "order": 12,
+   "title": "백금미 BAEK GEMMI 버추얼 인플루언서",
+   "cat": "캐릭터·굿즈",
+   "status": "공개",
+   "period": "2026.10 ~",
+   "links": [
+    [
+     "인스타 baekgemmi",
+     "https://www.instagram.com/baekgemmi"
+    ]
+   ]
+  },
+  {
+   "order": 13,
+   "title": "딜리버리훅 Delivery hook™",
+   "cat": "제품",
+   "status": "특허 출원",
+   "period": "2025",
+   "desc": "현관문에 자석으로 거는 배달음식 걸이"
+  },
+  {
+   "order": 14,
+   "title": "천기 天機 — AI 운세 사이트",
+   "cat": "프로그램·웹",
+   "status": "오픈 준비 중"
+  },
+  {
+   "order": 15,
+   "title": "서울문 SEOUL MOON — 서울 기념품 디저트",
+   "cat": "제품",
+   "status": "기획 중"
+  },
+  {
+   "order": 16,
+   "title": "C.A.N — 예술경영 원우 커뮤니티 앱",
+   "cat": "프로그램·웹",
+   "status": "기획 중"
+  },
+  {
+   "order": 17,
+   "title": "카페 음료 브랜드 (이름 비공개)",
+   "cat": "제품",
+   "status": "기획 중"
+  },
+  {
+   "order": 18,
+   "title": "건강기능식품 브랜드 (이름 비공개)",
+   "cat": "제품",
+   "status": "기획 중"
+  },
+  {
+   "order": 19,
+   "title": "성격 좋네 (AI 단편)",
+   "cat": "영상",
+   "status": "제작 중",
+   "period": "2026.11 ~",
+   "apps": [
+    {
+     "short": "BISFF",
+     "name": "부산국제단편영화제 AI 경쟁 (목표)",
+     "deadline": "2027-01-11",
+     "result": "출품 목표"
+    },
+    {
+     "short": "Runway",
+     "name": "Runway AI Festival (목표)",
+     "deadline": "2027-04-05",
+     "result": "출품 목표"
+    }
+   ]
+  },
+  {
+   "order": 20,
+   "title": "AI 여자 아이돌 3인조 (그룹명 미정)",
+   "cat": "캐릭터·굿즈",
+   "status": "제작 중",
+   "period": "2026.12"
+  },
+  {
+   "order": 101,
+   "title": "동지섣달 꽃 본 듯이",
+   "cat": "포스터·이미지",
+   "status": "미선정",
+   "period": "2026.12",
+   "img": "https://i.ytimg.com/vi/bf39iFZR92A/hqdefault.jpg",
+   "links": [
+    [
+     "쇼츠 (출품작)",
+     "https://youtube.com/shorts/bf39iFZR92A"
+    ]
+   ],
+   "apps": [
+    {
+     "short": "밀양",
+     "name": "밀양아리랑대축제 AI 포스터 공모전",
+     "deadline": "2026-12-11",
+     "announce": "2026-12-21",
+     "result": "미선정 (12.21 발표)"
+    }
+   ]
+  },
+  {
+   "order": 102,
+   "title": "밀양강이 품은 아리랑",
+   "cat": "포스터·이미지",
+   "status": "미선정",
+   "period": "2026.12",
+   "img": "https://i.ytimg.com/vi/S_th923k2i8/hqdefault.jpg",
+   "links": [
+    [
+     "쇼츠 (출품작)",
+     "https://youtube.com/shorts/S_th923k2i8"
+    ]
+   ],
+   "apps": [
+    {
+     "short": "밀양",
+     "name": "밀양아리랑대축제 AI 포스터 공모전",
+     "deadline": "2026-12-11",
+     "announce": "2026-12-21",
+     "result": "미선정 (12.21 발표)"
+    }
+   ]
+  },
+  {
+   "order": 103,
+   "title": "고마워유",
+   "cat": "영상",
+   "status": "발표 대기",
+   "period": "2026.12",
+   "apps": [
+    {
+     "short": "충남",
+     "name": "2026 충청남도 교통안전 콘텐츠 공모전 (숏폼)",
+     "deadline": "2026-12-11",
+     "announce": "2026-12-24",
+     "announceText": "12.24(목) 14:00",
+     "result": "발표 대기 · 시상식 12.28",
+     "where": "https://www.chungnam.go.kr/contest/competition/codeManage/view.do?menuNo=2600003&pssrpDspyCd=10016",
+     "note": "시상식 12.28"
+    }
+   ]
+  },
+  {
+   "order": 104,
+   "title": "CELADON 청자 용",
+   "cat": "영상",
+   "status": "제출 못 함",
+   "period": "2026.12",
+   "img": "https://i.ytimg.com/vi/C0Cqz6cMOJU/maxresdefault.jpg",
+   "links": [
+    [
+     "유튜브",
+     "https://youtu.be/C0Cqz6cMOJU"
+    ]
+   ],
+   "apps": [
+    {
+     "short": "힉스필드",
+     "name": "Higgsfield RUN:TIME 해커톤",
+     "deadline": "2026-12-13",
+     "result": "제출 못 함 (마감 지남)"
+    }
+   ]
+  },
+  {
+   "order": 105,
+   "title": "같이의 가치",
+   "cat": "영상",
+   "status": "수상",
+   "period": "2026.12",
+   "desc": "산골 마을버스와 협동조합 이야기의 노래 MV",
+   "apps": [
+    {
+     "short": "경북",
+     "name": "2026 사회연대경제 AI뮤직비디오 공모전 (경상북도)",
+     "deadline": "2026-12-13",
+     "announce": "2026-12-18",
+     "result": "🏆 장려상 · 시상식 12.28"
+    }
+   ]
+  },
+  {
+   "order": 106,
+   "title": "드리미·보태미·돋움이",
+   "cat": "캐릭터·굿즈",
+   "status": "발표 대기",
+   "period": "2026.12",
+   "apps": [
+    {
+     "short": "신보",
+     "name": "신용보증재단중앙회 신규 캐릭터 디자인 공모전",
+     "deadline": "2026-12-14",
+     "announce": "2026-12-18",
+     "announceText": "12.18 지남",
+     "result": "발표 대기",
+     "where": "https://www.all-con.co.kr/view/contest/545625",
+     "note": "예정일이 지났는데 아직 발표 없음"
+    }
+   ]
+  },
+  {
+   "order": 107,
+   "title": "아직 아가에요",
+   "cat": "영상",
+   "status": "발표 대기",
+   "period": "2026.12",
+   "apps": [
+    {
+     "short": "해수부",
+     "name": "2026 건전한 낚시문화 콘텐츠 공모전 (영상)",
+     "deadline": "2026-12-14",
+     "announce": "2026-12-24",
+     "announceText": "12.23~24경",
+     "result": "발표 대기",
+     "where": "https://www.fipa.or.kr/fipa/bbs/i-326/detail.do?ntt_sn=9445",
+     "note": "수상자만 개별 연락"
+    }
+   ]
+  },
+  {
+   "order": 108,
+   "title": "꿈결, 다섯 번째 문",
+   "cat": "영상",
+   "status": "발표 대기",
+   "period": "2026.12",
+   "apps": [
+    {
+     "short": "광주 동구",
+     "name": "광주 동구 「일상이 예술이 되는」 미디어아트 영상 공모전 (빛의읍성)",
+     "deadline": "2026-12-18",
+     "announce": "2026-12-24",
+     "announceText": "12.24(목)",
+     "result": "발표 대기",
+     "note": "구 누리집·개별 통보"
+    }
+   ]
+  },
+  {
+   "order": 109,
+   "title": "숨은 가치, 날아오르다",
+   "cat": "영상",
+   "status": "발표 대기",
+   "period": "2026.12",
+   "apps": [
+    {
+     "short": "중기부",
+     "name": "2026 지역 중소기업 숏폼 영상 공모전 (AI 영상 부문)",
+     "deadline": "2026-12-24",
+     "announce": "2027-01-20",
+     "announceText": "1월 중",
+     "result": "발표 대기",
+     "where": "https://www.tipa.or.kr/s040101/view/id/17931"
+    }
+   ]
+  },
+  {
+   "order": 110,
+   "title": "시드에게 바람을",
+   "cat": "영상",
+   "status": "발표 대기",
+   "period": "2026.12",
+   "apps": [
+    {
+     "short": "벤처투자",
+     "name": "한국벤처투자 「스타트업에 날개를!」 AI 영상 공모전 (정책이해)",
+     "deadline": "2026-12-29",
+     "announce": "2027-01-21",
+     "announceText": "1월 셋째 주",
+     "result": "발표 대기",
+     "note": "대국민평가 1.11~1.17"
+    }
+   ]
+  },
+  {
+   "order": 111,
+   "title": "식빵 한 장, 엄청 추운 나라 (가안)",
+   "cat": "영상",
+   "status": "기획 중",
+   "period": "2026.12 ~",
+   "apps": [
+    {
+     "short": "KRISS",
+     "name": "한국표준과학연구원 「측정으로 소개해요」 60초 숏폼",
+     "deadline": "2027-01-29",
+     "announce": "2027-02-02",
+     "result": "준비 중"
+    }
+   ]
+  },
+  {
+   "order": 112,
+   "title": "상주 감타래 축제 (가안)",
+   "cat": "기획안·문서",
+   "status": "제작 중",
+   "period": "2026.12 ~",
+   "apps": [
+    {
+     "short": "상주",
+     "name": "2026 상주시 대표축제 대국민 아이디어 공모전",
+     "deadline": "2027-01-15",
+     "result": "준비 중"
+    }
+   ]
+  },
+  {
+   "order": 113,
+   "title": "AI × XR 문화체험 사업",
+   "cat": "기획안·문서",
+   "status": "제작 중"
+  },
+  {
+   "order": 114,
+   "title": "나무비녀 (가제)",
+   "cat": "영상",
+   "status": "제작 중"
+  },
+  {
+   "order": 115,
+   "title": "아우구스티누스, 서울에 오다 (가제)",
+   "cat": "영상",
+   "status": "기획 중"
+  },
+  {
+   "order": 116,
+   "title": "백제 AR 미션",
+   "cat": "프로그램·웹",
+   "status": "제작 중",
+   "period": "2026.6",
+   "links": [
+    [
+     "AR 데모",
+     "https://younkyumi.github.io/baekje-ar"
+    ]
+   ]
+  },
+  {
+   "order": 117,
+   "title": "보령머드축제 포스터 공모",
+   "cat": "포스터·이미지",
+   "status": "보류",
+   "desc": "AI 작품 불가라 응모 안 함"
+  },
+  {
+   "order": 118,
+   "title": "서울국제AI광고영상제 1회",
+   "cat": "영상",
+   "status": "보류",
+   "desc": "응모 안 함"
+  },
+  {
+   "order": 119,
+   "title": "막상 (가제)",
+   "cat": "영상",
+   "status": "보류"
+  },
+  {
+   "order": 120,
+   "title": "마산 창원국제민주영화제용 새 AI 단편",
+   "cat": "영상",
+   "status": "보류"
+  },
+  {
+   "order": 121,
+   "title": "마르코프차 Morkovcha",
+   "cat": "영상",
+   "status": "제작 중",
+   "period": "2026.12 ~",
+   "apps": [
+    {
+     "short": "부산 AI경쟁",
+     "name": "제44회 부산국제단편영화제 · AI 경쟁",
+     "deadline": "2027-01-11",
+     "announce": "2027-03-05",
+     "result": "준비 중"
+    },
+    {
+     "short": "디아스포라",
+     "name": "제15회 디아스포라영화제",
+     "deadline": "2027-01-15",
+     "result": "준비 중"
+    }
+   ]
+  }
+ ]
+}
