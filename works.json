@@ -371,7 +371,15 @@
      "result": "미선정 (12.23 발표)",
      "where": "https://www.all-con.co.kr/view/contest/545625"
     }
-   ]
+   ],
+   "img": "https://i.ytimg.com/vi/sbWQ-VyOoyg/maxresdefault.jpg",
+   "links": [
+    [
+     "유튜브 (출품작)",
+     "https://youtu.be/sbWQ-VyOoyg"
+    ]
+   ],
+   "desc": "신용보증재단중앙회 캐릭터 공모전 출품작 세 점"
   },
   {
    "order": 107,
@@ -388,7 +396,15 @@
      "result": "미선정 (12.23 발표)",
      "where": "https://www.fipa.or.kr/fipa/bbs/i-326/detail.do?ntt_sn=9445"
     }
-   ]
+   ],
+   "img": "https://i.ytimg.com/vi/4vORkONSnCI/maxresdefault.jpg",
+   "links": [
+    [
+     "쇼츠 (출품작)",
+     "https://youtube.com/shorts/4vORkONSnCI"
+    ]
+   ],
+   "desc": "어린 감성돔 돔이를 놓아주는 3D 애니메이션"
   },
   {
    "order": 108,
