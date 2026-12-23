@@ -45,16 +45,15 @@ for w in W:
             results.append(f'<li><b>{e(w["title"])}</b> — {e(r)}<br><span class="sub">{e(a["name"])}</span></li>')
 
 def card(w):
-    img = (f'<img src="{e(w["img"])}" alt="" loading="lazy">' if w.get('img')
-           else f'<div class="emo">{EMO.get(w.get("cat"), "✨")}</div>')
-    meta = ' · '.join(x for x in [w.get('cat'), w.get('period')] if x)
+    img = f'<div class="thumb"><img src="{e(w["img"])}" alt="" loading="lazy"></div>' if w.get('img') else ''
+    meta = EMO.get(w.get('cat'), '✨') + ' ' + ' · '.join(x for x in [w.get('cat'), w.get('period')] if x)
     apps = ''.join(
         f'<li><b>{e(a["short"])}</b> {e(a["result"])}'
         + (f' · 마감 {md(a["deadline"])}' if a.get('deadline') and '대기' not in a['result'] and '🏆' not in a['result'] and '미선정' not in a['result'] else '')
         + (f' · 발표 {e(a.get("announceText") or md(a["announce"]))}' if a.get('announce') and ('대기' in a['result'] or '투표' in a['result']) else '')
         + '</li>' for a in w.get('apps', []))
     links = ' '.join(f'<a class="btn" href="{e(u)}">{e(t)}</a>' for t, u in w.get('links', []))
-    return (f'<article class="card"><div class="thumb">{img}</div><div class="body">'
+    return (f'<article class="card">{img}<div class="body">'
             f'<div class="top">{chip(w["status"])}<span class="meta">{e(meta)}</span></div>'
             f'<h3>{e(w["title"])}</h3>'
             + (f'<p>{e(w["desc"])}</p>' if w.get('desc') else '')
